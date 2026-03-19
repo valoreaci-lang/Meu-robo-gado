@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 
 # --- COLOQUE SEUS DADOS AQUI ---
 TOKEN = "8588052322"
-CHAT_ID = "AAEraKnzeDWUvgGKSzYgX3SwEpYsf1Kteqo"
+CHAT_ID = "8588052322"
 
 def buscar_nespro():
     url = "https://www.ufrgs.br/nespro/"
